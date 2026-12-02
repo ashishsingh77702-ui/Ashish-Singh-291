@@ -1,0 +1,8 @@
+{
+  "name": "SAP S/4HANA Logistics & SCM",
+  "description": "Enterprise SAP S/4HANA Logistics & Supply Chain Management workspace with Fiori-inspired launchpad, T-Code navigation, P2P, O2C, IM/WM, TM, MRP, QM, and live document flows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
